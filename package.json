@@ -6,6 +6,6 @@
     "validate.js": "0.12.0"
   },
   "devDependencies": {
-    "aws-sdk": "2.176.0"
+    "aws-sdk": "2.1693.0"
   }
 }
